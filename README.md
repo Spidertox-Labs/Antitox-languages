@@ -1,6 +1,6 @@
 # Intelli Languages
 
-Translations of the [Intelli](https://github.com/spidertox/Intelli) Android app, made by the people who use it.
+Translations of the [Intelli](https://github.com/Spidertox-Labs/Antitox-Code) Android app, made by the people who use it.
 
 The app itself ships only English. Every other language lives here, so the app stays small, any language can be
 added or fixed at any time without a new app release, and no language gets a special place.

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/spidertox/Intelli-languages/HEAD/schema/antigem-language.schema.json",
+  "$id": "https://raw.githubusercontent.com/Spidertox-Labs/Antitox-languages/HEAD/schema/antigem-language.schema.json",
   "title": "Intelli language pack",
   "description": "A translation of the Intelli app. See CONTRIBUTING.md.",
   "type": "object",

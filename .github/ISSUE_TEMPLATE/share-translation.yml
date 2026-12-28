@@ -10,7 +10,7 @@ body:
         then attach that file below. If GitHub refuses the `.json` file, zip it first.
 
         **No need to say which language it is:** the file says it. If a pack with the same language code and
-        variant is [already here](https://github.com/spidertox/Intelli-languages#languages), your texts update
+        variant is [already here](https://github.com/Spidertox-Labs/Antitox-languages#languages), your texts update
         it; otherwise it becomes a new pack. To add another style or script of a language that's here, give it a
         variant in the app first (**⋮ → Name & details**, e.g. *Formal* or *Latin letters*).
   - type: textarea

@@ -22,7 +22,7 @@ concurrency:
 
 env:
   # the app's English texts (the branch the app is developed on)
-  APP_ENGLISH_URL: https://raw.githubusercontent.com/spidertox/Intelli/main/app/src/main/assets/i18n/en.json
+  APP_ENGLISH_URL: https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/app/src/main/assets/i18n/en.json
 
 jobs:
   publish:

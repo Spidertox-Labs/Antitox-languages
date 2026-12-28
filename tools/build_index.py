@@ -22,7 +22,7 @@ LANGUAGES = os.path.join(ROOT, 'languages')
 ENGLISH = os.path.join(ROOT, 'en.json')
 INDEX = os.path.join(ROOT, 'index.json')
 README = os.path.join(ROOT, 'README.md')
-REPOSITORY = 'spidertox/Intelli-languages'
+REPOSITORY = 'Spidertox-Labs/Antitox-languages'
 
 FORMAT = 'antigem-language'
 FORMAT_VERSIONS = (1, 2)
