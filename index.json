@@ -1,10 +1,10 @@
 {
-  "format": "antigem-language-index",
+  "format": "intelli-language-index",
   "format_version": 1,
   "repository": "Spidertox-Labs/Antitox-languages",
   "english": {
-    "texts": 9549,
-    "sha256": "fef472091192fe94297c3b29fecc3ed0a8de7bc6bdafdb74988660e5cd572df6"
+    "texts": 13626,
+    "sha256": "80877b54c091445f8f375c70399ea7747321cbc383360bc0c9cb0703ff41458e"
   },
   "languages": [
     {
@@ -14,7 +14,7 @@
       "native_name": "العربية",
       "variant": "",
       "rtl": true,
-      "description": "Complete Arabic (العربية) translation for Intelli, covering all UI texts with unified terminology, RTL punctuation («» & ←), and disambiguation diacritics. Translated with AI assistance and reviewed by AbdulAziz-Hatem.",
+      "description": "Complete Arabic (العربية) translation for Antitox Code, covering all UI texts with unified terminology, RTL punctuation («» & ←), and disambiguation diacritics. Translated with AI assistance and reviewed by AbdulAziz-Hatem.",
       "authors": [
         {
           "name": "AbdulAziz-Hatem",
@@ -23,15 +23,67 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.11",
-      "translated": 8267,
-      "outdated": 38,
-      "total": 9549,
+      "app_version": "3.0.0-beta.7",
+      "translated": 13409,
+      "outdated": 594,
+      "total": 13626,
       "path": "languages/ar/ar.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 1410203,
-      "sha256": "8a3151b4aacd1a856fbb51a205deb3b0e54ce593c2733c16ab9ad3f8a195e347"
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 2172547,
+      "sha256": "9f83778825ab752692dd9b1e9d1c646e4405ebcadfd6c2ba4d51d8c1d6e36bf5"
+    },
+    {
+      "id": "az",
+      "code": "az",
+      "name": "Azerbaijani",
+      "native_name": "Azərbaycan",
+      "variant": "",
+      "rtl": false,
+      "description": "Azerbaijani (Azərbaycan) translation for Antitox Code.",
+      "authors": [
+        {
+          "name": "fn",
+          "github": "ferhadnecef",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11326,
+      "outdated": 655,
+      "total": 13626,
+      "path": "languages/az/az.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1672845,
+      "sha256": "81e8e7b72dbcc3cb793622a270dc08e956f53af752421be603989bb9d00d378a"
+    },
+    {
+      "id": "bn",
+      "code": "bn",
+      "name": "Bengali",
+      "native_name": "বাংলা",
+      "variant": "",
+      "rtl": false,
+      "description": "পুরো অ্যাপের জন্য স্বাভাবিক বাংলা অনুবাদ — অর্থ অনুযায়ী করা, আক্ষরিক নয়।",
+      "authors": [
+        {
+          "name": "MD Tamim Hasan Akando",
+          "github": "mthtamim",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.4",
+      "translated": 11357,
+      "outdated": 657,
+      "total": 13626,
+      "path": "languages/bn/bn.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 2156127,
+      "sha256": "87d0f019b616a6fd8fe051fa7f3dd4f908729c9988e4889fd6e87bb9715efab3"
     },
     {
       "id": "zh-hans",
@@ -40,7 +92,7 @@
       "native_name": "简体中文",
       "variant": "",
       "rtl": false,
-      "description": "Complete Simplified Chinese (简体中文) translation for Intelli, covering all UI texts. Translated with AI assistance and reviewed by Zmin.",
+      "description": "Complete Simplified Chinese (简体中文) translation for Antitox Code, covering all UI texts. Translated with AI assistance and reviewed by Zmin.",
       "authors": [
         {
           "name": "Zmin",
@@ -49,41 +101,216 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.11",
-      "translated": 8267,
-      "outdated": 38,
-      "total": 9549,
+      "app_version": "3.0.0-beta.8",
+      "translated": 13392,
+      "outdated": 598,
+      "total": 13626,
       "path": "languages/zh-Hans/zh-hans.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 1193345,
-      "sha256": "90bba1efe61585db8ff5c59a28085e3d0803a82119a9a8859e930aa96f77f3df"
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1820366,
+      "sha256": "72335acbeef04385374654eb7b16497018e668fd69ba9ec4b788282d4236d5f1"
     },
     {
-      "id": "en-pirate-test",
-      "code": "en",
-      "name": "Pirate English (TEST)",
-      "native_name": "Pirate Speak",
-      "variant": "Test only, not for use",
+      "id": "de",
+      "code": "de",
+      "name": "German",
+      "native_name": "Deutsch",
+      "variant": "",
       "rtl": false,
-      "description": "TEST PACK, not a real translation. It's here to try downloading, updating and removing languages, so please don't use it for real. Every text is silly pirate speak made by swapping words. Arr!",
+      "description": "Deutsches Sprachpaket für Antitox Code. Generiert aus en.json; fehlende Übersetzungen sind noch auf Englisch und müssen ergänzt werden.",
       "authors": [
         {
-          "name": "AntiGem",
-          "github": "Santoshkurmi",
-          "role": "Test pack"
+          "name": "Viktor Olenberg",
+          "github": "Vitjao777",
+          "role": "Translation"
+        },
+        {
+          "name": "GitHub Copilot",
+          "github": "copilot",
+          "role": "AI"
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.5",
-      "translated": 4794,
-      "outdated": 34,
-      "total": 9549,
-      "path": "languages/en/en-pirate-test.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 778382,
-      "sha256": "761fdc53b642c10cff7f80e3b6e320130579d070300599cdec5bfbd10a709367"
+      "app_version": "2.0.5",
+      "translated": 11336,
+      "outdated": 655,
+      "total": 13626,
+      "path": "languages/de/de.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1558416,
+      "sha256": "7769d383efdbab9c4f8cc1067780f6d2846af309b2cc4223e8e4e40759941e8d"
+    },
+    {
+      "id": "hi",
+      "code": "hi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "variant": "",
+      "rtl": false,
+      "description": "Hindi for the whole app, translated with AI (Claude). Not yet reviewed by a native speaker, so some texts may be wrong or sound unnatural: please report them or send a better version.",
+      "authors": [
+        {
+          "name": "Antitox Code",
+          "role": "AI translation, not reviewed"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.6-beta.3",
+      "translated": 9245,
+      "outdated": 541,
+      "total": 13626,
+      "path": "languages/hi/hi.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1785685,
+      "sha256": "897cdaf8929511b3a244a3e6416001564824bcef1ec0af711b4b571ebe864d78"
+    },
+    {
+      "id": "id",
+      "code": "id",
+      "name": "Indonesian",
+      "native_name": "Bahasa Indonesia",
+      "variant": "",
+      "rtl": false,
+      "description": "Lokalisasi Bahasa Indonesia v4 untuk Antitox Code 2.0.9-beta.4. Terjemahan dan penyempurnaan dibantu AI.",
+      "authors": [
+        {
+          "name": "Neryou",
+          "github": "Noirero",
+          "role": "Lokalisasi"
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-beta.7",
+      "translated": 13421,
+      "outdated": 732,
+      "total": 13626,
+      "path": "languages/id/id.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1861293,
+      "sha256": "02cd85b373ab53ae572cc3e46a7d00969edb110e7e4789944844ad928854b0f3"
+    },
+    {
+      "id": "it",
+      "code": "it",
+      "name": "Italian",
+      "native_name": "Italiano",
+      "variant": "",
+      "rtl": false,
+      "description": "Traduzione completa dell interfaccia di Antitox Code in italiano.",
+      "authors": [
+        {
+          "name": "suka"
+        },
+        {
+          "name": "Traduzione lingua italiana"
+        },
+        {
+          "name": "mirkoprx",
+          "github": "mirkoprx"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 10904,
+      "outdated": 626,
+      "total": 13626,
+      "path": "languages/it/it.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1551032,
+      "sha256": "4ce3111aaa6e6b601f9e458db6fcec0361e4be81afff0381c214b267d4389f78"
+    },
+    {
+      "id": "ne",
+      "code": "ne",
+      "name": "Nepali",
+      "native_name": "नेपाली",
+      "variant": "",
+      "rtl": false,
+      "description": "Nepali for the whole app, translated with AI (Claude). Not yet reviewed by a native speaker, so some texts may be wrong or sound unnatural: please report them or send a better version.",
+      "authors": [
+        {
+          "name": "Antitox Code",
+          "role": "AI translation, not reviewed"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.6-beta.3",
+      "translated": 9245,
+      "outdated": 541,
+      "total": 13626,
+      "path": "languages/ne/ne.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1815751,
+      "sha256": "0d249586110d8a408d0594833d0ed6f3d518ce758262f79e436e1981291ba054"
+    },
+    {
+      "id": "pl",
+      "code": "pl",
+      "name": "Polish",
+      "native_name": "Polski",
+      "variant": "",
+      "rtl": false,
+      "description": "Pełne polskie tłumaczenie interfejsu Antitox Code — zwięzłe, naturalne sformułowania w standardowym stylu aplikacji. Przetłumaczone z pomocą AI.",
+      "authors": [
+        {
+          "name": "Antitox Code",
+          "role": "AI"
+        },
+        {
+          "name": "BM"
+        },
+        {
+          "name": "ShadowUSM",
+          "github": "ShadowUSM"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.7",
+      "translated": 10980,
+      "outdated": 639,
+      "total": 13626,
+      "path": "languages/pl/pl.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1603489,
+      "sha256": "70ccae2e89ab0bf0b14f4bf9756d2c333fe203df7d408281f59df53248dbda64"
+    },
+    {
+      "id": "pt-br",
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "native_name": "Português (Brasil)",
+      "variant": "",
+      "rtl": false,
+      "description": "Brazilian Portuguese. Machine-translated with OPUS-MT and reviewed with AI assistance. Independent native-speaker review is pending.",
+      "authors": [
+        {
+          "name": "OPUS-MT / University of Helsinki",
+          "url": "https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-pt",
+          "role": "Machine translation"
+        },
+        {
+          "name": "Coding-BR",
+          "github": "Coding-BR",
+          "role": "Submission"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11326,
+      "outdated": 655,
+      "total": 13626,
+      "path": "languages/pt-BR/pt-br.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1639470,
+      "sha256": "698437d7384eab5e266d1bfa06017fb8b000538cd84c4fda2de10722c56a9ef3"
     },
     {
       "id": "ru",
@@ -92,24 +319,83 @@
       "native_name": "Русский",
       "variant": "",
       "rtl": false,
-      "description": "Complete Russian (Русский) translation for Intelli, covering all UI texts. Translated by kuprizzz.",
+      "description": "Complete Russian (Русский) translation for Antitox Code, covering all UI texts. Translated by kuprizzz.",
       "authors": [
         {
           "name": "kuprizzz",
           "github": "Selyrith",
           "role": "Translation"
+        },
+        {
+          "name": "fn",
+          "github": "ferhadnecef",
+          "role": "Translation"
+        },
+        {
+          "name": "fn ferhadnecef translate"
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.5",
-      "translated": 7196,
-      "outdated": 35,
-      "total": 9549,
+      "app_version": "2.0.9-beta.7",
+      "translated": 11351,
+      "outdated": 656,
+      "total": 13626,
       "path": "languages/ru/ru.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 1274761,
-      "sha256": "1b75da11b6dcf34d8e5bed72a830d2c45b8852a444410216f6e88681e04c191f"
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1948373,
+      "sha256": "0a41e8bd9384d556776746f25aeec85c596079140344a6e80bc51b49ecef3bc0"
+    },
+    {
+      "id": "es",
+      "code": "es",
+      "name": "Spanish",
+      "native_name": "Español",
+      "variant": "",
+      "rtl": false,
+      "description": "Traducción completa al español para Antitox Code, cubre la totalidad de los textos. Traducido con IA, revisado por un humano",
+      "authors": [
+        {
+          "name": "Haggy Tlahuisca",
+          "github": "HaggiTlahuisca",
+          "role": "Revisor"
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-beta.6",
+      "translated": 13376,
+      "outdated": 730,
+      "total": 13626,
+      "path": "languages/es/es.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1908439,
+      "sha256": "3fe520357c0423f27fa4c72336282b20291eb737033a4409d388b16e6e094e3f"
+    },
+    {
+      "id": "th",
+      "code": "th",
+      "name": "Thai",
+      "native_name": "ไทย",
+      "variant": "",
+      "rtl": false,
+      "description": "Thai translation of Antitox Code, translated with AI.",
+      "authors": [
+        {
+          "name": "pigotja",
+          "github": "pigotja"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 11326,
+      "outdated": 655,
+      "total": 13626,
+      "path": "languages/th/th.json",
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 2172798,
+      "sha256": "10bd9023a3b77a30e2acf8e3ef66739100dfb331b6a9d39650ce30cbd813372c"
     },
     {
       "id": "turkish",
@@ -118,7 +404,7 @@
       "native_name": "Türkçe",
       "variant": "",
       "rtl": false,
-      "description": "Intelli arayüzünün Türkçe çevirisi (7567/7567). AI ile çevrildi; henüz anadili konuşan biri tarafından gözden geçirilmedi.",
+      "description": "Antitox Code arayüzünün Türkçe çevirisi (tam). AI ile çevrildi; ana dili konuşan biri tarafından gözden geçirilmedi.",
       "authors": [
         {
           "name": "muazzezwq",
@@ -127,15 +413,15 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.5",
-      "translated": 7502,
-      "outdated": 36,
-      "total": 9549,
+      "app_version": "2.0.7-beta.4",
+      "translated": 10997,
+      "outdated": 639,
+      "total": 13626,
       "path": "languages/tr/turkish.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 1125724,
-      "sha256": "e8d126e3a080d5c60d4624e1c95adddc76eca1bf05b2d6c7bfbf133fe029ba76"
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1581708,
+      "sha256": "448b2786c02092a2fad51ef40b8897f8c88454f9f735051312da25627482553a"
     },
     {
       "id": "vi",
@@ -144,26 +430,38 @@
       "native_name": "Tiếng Việt",
       "variant": "",
       "rtl": false,
-      "description": "Bản dịch tiếng Việt cho Intelli",
+      "description": "Bản dịch tiếng Việt cho Antitox Code",
       "authors": [
         {
-          "name": "AntiGem AI"
+          "name": "Antitox Code"
         },
         {
           "name": "anhthao121",
           "github": "anhthao121"
+        },
+        {
+          "name": "huyzxr",
+          "github": "huyzxr",
+          "role": "Translation"
+        },
+        {
+          "name": "thtuan612",
+          "github": "thtuan612"
+        },
+        {
+          "name": "I intend to add this."
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.7",
-      "translated": 7528,
-      "outdated": 0,
-      "total": 9549,
+      "app_version": "3.0.0-beta.4",
+      "translated": 13147,
+      "outdated": 720,
+      "total": 13626,
       "path": "languages/vi/vi.json",
-      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
-      "updated": "2026-11-28",
-      "size": 757812,
-      "sha256": "698fab37c6a7a053c769b4eb8f788f948535de11ed1d1f03d61e2a32109589d2"
+      "commit": "add4675a20fba233fe83e2a7ee27cc3e12dee4f9",
+      "updated": "2026-12-28",
+      "size": 1972606,
+      "sha256": "6207c51a049ec07dca806f18882b0a2346f6203abe024cfc953da3f505f91974"
     }
   ]
 }
