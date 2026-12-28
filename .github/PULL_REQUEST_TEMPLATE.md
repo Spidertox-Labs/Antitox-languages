@@ -1,4 +1,4 @@
-<!-- Thanks for translating Intelli! -->
+<!-- Thanks for translating Antitox Code! -->
 
 **Language:** <!-- e.g. Nepali (ne) -->
 **Pack:** <!-- languages/<code>/<id>.json -->

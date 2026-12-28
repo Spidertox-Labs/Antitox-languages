@@ -45,12 +45,10 @@ jobs:
       BRANCH: translation/issue-${{ github.event.issue.number }}
       BASE: ${{ github.event.repository.default_branch }}
     steps:
-      # the deploy key lets an author's update onto main (the ruleset lets deploy keys through)
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
-          ssh-key: ${{ secrets.PUBLISH_DEPLOY_KEY }}
 
       - name: Read the issue and its file
         id: pack

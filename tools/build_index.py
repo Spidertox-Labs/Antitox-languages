@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Checks every language pack and writes index.json (the list the Intelli app reads) and the table in README.md.
+Checks every language pack and writes index.json (the list the Antitox Code app reads) and the table in README.md.
 
     python3 tools/build_index.py            check all packs, then write index.json and README.md
     python3 tools/build_index.py --check    only check (exit code 1 when a pack has errors); used on pull requests
@@ -24,7 +24,7 @@ INDEX = os.path.join(ROOT, 'index.json')
 README = os.path.join(ROOT, 'README.md')
 REPOSITORY = 'Spidertox-Labs/Antitox-languages'
 
-FORMAT = 'antigem-language'
+FORMAT = 'intelli-language'
 FORMAT_VERSIONS = (1, 2)
 PLURAL_FORMS = ['zero', 'one', 'two', 'few', 'many', 'other']
 PLACEHOLDER = re.compile(r'\{([A-Za-z_][A-Za-z0-9_]*)\}')
@@ -426,7 +426,7 @@ def main(argv):
 
     # publishing skips packs with errors (the pull request check stops them before they get here)
     index = OrderedDict([
-        ('format', 'antigem-language-index'),
+        ('format', 'intelli-language-index'),
         ('format_version', 1),
         ('repository', REPOSITORY),
         ('english', OrderedDict([('texts', len(english)), ('sha256', hashlib.sha256(open(ENGLISH, 'rb').read()).hexdigest())])),

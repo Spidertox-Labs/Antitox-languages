@@ -1,6 +1,6 @@
-# Intelli Languages
+# Antitox Code Languages
 
-Translations of the [Intelli](https://github.com/Spidertox-Labs/Antitox-Code) Android app, made by the people who use it.
+Translations of the [Antitox Code](https://github.com/Spidertox-Labs/Antitox-Code) Android app, made by the people who use it.
 
 The app itself ships only English. Every other language lives here, so the app stays small, any language can be
 added or fixed at any time without a new app release, and no language gets a special place.
@@ -73,7 +73,7 @@ GitHub username, what they did). By hand, fill in the top of the file:
 
 ```json
 {
-  "format": "antigem-language",
+  "format": "intelli-language",
   "format_version": 2,
   "code": "zh-Hans",
   "name": "Chinese (Simplified)",
@@ -108,8 +108,8 @@ Choose one.
 2. Then:
 
    ```sh
-   git clone https://github.com/YOUR-NAME/Intelli-languages
-   cd Intelli-languages
+   git clone https://github.com/YOUR-NAME/Antitox-languages
+   cd Antitox-languages
    git checkout -b add-zh-hans
    mkdir -p languages/zh-Hans
    cp ~/Downloads/intelli-language-chinese-simplified.json languages/zh-Hans/zh-hans.json
@@ -180,8 +180,8 @@ languages/zh-Hans/zh-hans.json           ok  6950/7262 texts, 12 outdated, 2 war
 
 **Errors** stop a pack from being published and fail the pull request. **Warnings** are only advice.
 Your editor can also check the file as you type: point it to
-[`schema/antigem-language.schema.json`](schema/antigem-language.schema.json) (in VS Code, add
-`"$schema": "../../schema/antigem-language.schema.json"` at the top of the file).
+[`schema/intelli-language.schema.json`](schema/intelli-language.schema.json) (in VS Code, add
+`"$schema": "../../schema/intelli-language.schema.json"` at the top of the file).
 
 ### Fix check errors
 
@@ -261,6 +261,6 @@ brings back older texts, waits for your review instead of being published automa
 ## License
 
 The translations are © their authors (listed in each pack's `authors`) and are licensed under the
-[GNU General Public License v3.0](LICENSE) or any later version, the same license as the Intelli app.
+[GNU General Public License v3.0](LICENSE) or any later version, the same license as the Antitox Code app.
 They translate the app's own texts, so they share its license. By sending a translation (a pull request or the
 "Share a translation" form), you agree to share it under this license.

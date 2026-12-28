@@ -21,24 +21,20 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # the app's English texts (the branch the app is developed on)
   APP_ENGLISH_URL: https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/app/src/main/assets/i18n/en.json
 
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      # main is protected (pull requests + the "check"): this workflow pushes with a deploy key, which the
-      # ruleset lets through. The key's private half is the PUBLISH_DEPLOY_KEY secret (Settings → Secrets → Actions).
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          ssh-key: ${{ secrets.PUBLISH_DEPLOY_KEY }}
 
       - name: Fetch the app's English texts
         run: |
           if curl -fsSL "$APP_ENGLISH_URL" -o /tmp/en.json \
-             && python3 -c 'import json,sys; d=json.load(open("/tmp/en.json",encoding="utf-8")); sys.exit(0 if d.get("format")=="antigem-language" and len(d.get("strings",{}))>100 else 1)'; then
+             && python3 -c 'import json,sys; d=json.load(open("/tmp/en.json",encoding="utf-8")); sys.exit(0 if d.get("format")=="intelli-language" and len(d.get("strings",{}))>100 else 1)'; then
             cp /tmp/en.json en.json
           else
             echo "::warning::Could not fetch the app's en.json, keeping the one in the repository"

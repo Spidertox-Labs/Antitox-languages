@@ -148,8 +148,8 @@ def parse_pack(data):
         raise Refused('The file isn\'t UTF-8 text. Please send the file the app saved, as it is.')
     except ValueError as e:
         raise Refused('The file isn\'t valid JSON (%s). Please send the file the app saved, as it is.' % e)
-    if not isinstance(o, dict) or o.get('format') != 'antigem-language':
-        raise Refused('This isn\'t an Intelli language file. In the app: **Settings → Language → ⋮ on your '
+    if not isinstance(o, dict) or o.get('format') != 'intelli-language':
+        raise Refused('This isn\'t an Antitox Code language file. In the app: **Settings → Language → ⋮ on your '
                       'language → Send to the community → Save the file**, then attach that file.')
     if not isinstance(o.get('code'), str) or not CODE.match(o['code']):
         raise Refused('The file\'s `"code"` should be a language code like `ne`, `pt-BR` or `zh-Hans`.')

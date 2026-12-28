@@ -1,4 +1,4 @@
-# Translating Intelli
+# Translating Antitox Code
 
 Thank you for helping. Every text the app shows has a **key** (like `settings.language.appLanguage`) and an
 English text. A translation gives its own text for each key; the app shows English for any key it leaves out, so a
@@ -47,7 +47,7 @@ pack is usually better than starting a second one. Start a new pack when you wan
 
 ```json
 {
-  "format": "antigem-language",
+  "format": "intelli-language",
   "format_version": 2,
   "code": "ne",
   "name": "Nepali",
@@ -73,7 +73,7 @@ pack is usually better than starting a second one. Start a new pack when you wan
 
 | Field | |
 |---|---|
-| `format`, `format_version` | Always `"antigem-language"` and `2`. |
+| `format`, `format_version` | Always `"intelli-language"` and `2`. |
 | `id` | Optional. If it's there, it must be the file name. |
 | `code` | The language code. It must match the folder name, and the app uses it for plural rules. |
 | `name` | The language's name in English: `Nepali`. |
@@ -87,7 +87,7 @@ pack is usually better than starting a second one. Start a new pack when you wan
 | `strings` | `key → text`. Keys you leave out show in English. |
 | `sources` | `key → hash` of the English each text was translated from. The app writes it; keep it as it is. It's how outdated texts are found when the English changes. |
 
-Your editor can check the file as you type: [`schema/antigem-language.schema.json`](schema/antigem-language.schema.json).
+Your editor can check the file as you type: [`schema/intelli-language.schema.json`](schema/intelli-language.schema.json).
 
 ### Codes and ids
 
@@ -150,7 +150,7 @@ least work, download the language again in an up-to-date app before you start.
   (`zero`, `one`, `two`, `few`, `many`, `other`; `other` is required). The app picks the form from
   [the language's plural rules](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html).
 - **Keep buttons, tabs and chips short.** They sit on a phone screen.
-- **Don't translate** names of apps, agents, models and services (Intelli, Claude, Codex, OpenCode, Antigravity,
+- **Don't translate** names of apps, agents, models and services (Antitox Code, Claude, Codex, OpenCode, Antigravity,
   Gemini, GitHub, Termux…), commands, file paths and code.
 - **Write the way people talk** in your language on their phones. Follow the style your phone's own system uses.
 - Line breaks (`\n`) and punctuation like `·` and `…` can stay where they fit your language.
@@ -178,7 +178,7 @@ share it under GPL-3.0-or-later.** You keep the credit: your name stays in the p
   **Approve workflows to run** in its merge box, then review, approve and merge it.
 - **`main` is protected:** changes go through a pull request with the `check` passing and an approval. The check
   uses `main`'s own `tools/` and `en.json`, never the pull request's copy. The publish workflow pushes `index.json`
-  with a deploy key (the `PUBLISH_DEPLOY_KEY` secret) that the rule lets through.
+  automatically via GitHub Actions.
 
 ## What happens after a merge
 

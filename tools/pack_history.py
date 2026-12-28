@@ -129,7 +129,7 @@ def summary(res, incoming, current, keys_shown=8):
                      'to keep.' % (len(res['conflicts']), '' if len(res['conflicts']) == 1 else 's',
                                    keys(res['conflicts'])))
     if older_app(incoming, current):
-        lines.append('- Your file comes from Intelli %s, and this pack is already at %s. Updating the app and '
+        lines.append('- Your file comes from Antitox Code %s, and this pack is already at %s. Updating the app and '
                      'downloading the language again gives you the newest texts to start from.'
                      % (incoming.get('app_version'), current.get('app_version')))
     return lines

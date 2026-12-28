@@ -1,0 +1,87 @@
+name: Sync upstream languages
+
+on:
+  schedule:
+    - cron: '23 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+env:
+  APP_ENGLISH_URL: https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/app/src/main/assets/i18n/en.json
+  UPSTREAM_LANG_REPO: ${{ vars.UPSTREAM_LANG_REPO }}
+  UPSTREAM_RULES_JSON: ${{ vars.UPSTREAM_RULES_JSON }}
+  SKIP_PACKS: ${{ vars.SKIP_PACKS }}
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check configuration
+        run: |
+          if [ -z "$UPSTREAM_LANG_REPO" ]; then
+            echo "::warning::UPSTREAM_LANG_REPO variable is not configured; skipping sync."
+            exit 0
+          fi
+          echo "CONFIGURED=true" >> "$GITHUB_ENV"
+
+      - name: Fetch app English texts
+        if: env.CONFIGURED == 'true'
+        run: |
+          if curl -fsSL "$APP_ENGLISH_URL" -o /tmp/en.json \
+             && python3 -c 'import json,sys; d=json.load(open("/tmp/en.json",encoding="utf-8")); sys.exit(0 if d.get("format")=="intelli-language" and len(d.get("strings",{}))>100 else 1)'; then
+            cp /tmp/en.json en.json
+          else
+            echo "::warning::Could not fetch app en.json, keeping existing en.json"
+          fi
+
+      - name: Clone upstream source
+        if: env.CONFIGURED == 'true'
+        run: |
+          git clone --depth 1 "https://github.com/${UPSTREAM_LANG_REPO}.git" "$RUNNER_TEMP/upstream-langs"
+
+      - name: Sync and brand-clean packs
+        if: env.CONFIGURED == 'true'
+        env:
+          UPSTREAM_DIR: ${{ runner.temp }}/upstream-langs
+        run: python3 tools/sync_upstream.py
+
+      - name: Validate packs
+        if: env.CONFIGURED == 'true'
+        run: python3 tools/build_index.py --check
+
+      - name: Commit synced language packs
+        if: env.CONFIGURED == 'true'
+        run: |
+          git add en.json languages/
+          if git diff --cached --quiet; then
+            echo "No upstream pack updates"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync community language packs"
+          git push
+
+      - name: Rebuild index.json with committed pack SHAs
+        if: env.CONFIGURED == 'true'
+        run: |
+          python3 tools/build_index.py
+          git add index.json README.md .github/pack-owners.json
+          if git diff --cached --quiet; then
+            echo "index.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the language list"
+          git push
