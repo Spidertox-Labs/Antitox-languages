@@ -9324,7 +9324,7 @@
     "settings.chrootBuild.needsTheChrootBuildOfIntelli": "Needs the chroot build of Antitox Code",
     "settings.chrootBuild.networkError": "network error",
     "settings.chrootBuild.onARootedPhoneAgentsCan": "On a rooted phone, agents can run in a real Ubuntu (apt, glibc, sudo) through a chroot. It uses a Linux build of Antitox Code's bridge, which only the chroot build carries (about 4 MB more), so other phones don't download it.",
-    "settings.chrootBuild.openTheReleasesPageIntelliV": "Open the releases page (Intelli-v…-chroot.apk)",
+    "settings.chrootBuild.openTheReleasesPageIntelliV": "Open the releases page (Antitox-Code-v…-chroot.apk)",
     "settings.chrootBuild.settingUpTheChrootAfterwardsNeeds": "• Setting up the chroot afterwards needs root (Magisk, KernelSU or APatch).",
     "settings.chrootBuild.theChrootBuild": "The chroot build",
     "settings.chrootBuild.theDownloadFailedValue": "The download failed: {value}",
