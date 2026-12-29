@@ -271,14 +271,14 @@
       ],
       "based_on": "",
       "app_version": "2.0.9-beta.1",
-      "translated": 11128,
-      "outdated": 654,
+      "translated": 11327,
+      "outdated": 662,
       "total": 13767,
       "path": "languages/fa/fa.json",
-      "commit": "5e405121c719627a597b67519967371efcf8703b",
+      "commit": "26466ec70b57240c8f0a73c8be051a523e28236b",
       "updated": "2026-12-29",
-      "size": 1845547,
-      "sha256": "742c0c02621635fefa6a7ba471818bd0c811c0c4a09ac42bd5a2c2584216e516"
+      "size": 1877416,
+      "sha256": "3d2681204dcaa8f9d0b4758ba9c2cc2ea6f4445e7cfad641d1c3ab0670a2522b"
     },
     {
       "id": "pl",
@@ -367,15 +367,15 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.18-beta.6",
-      "translated": 13767,
+      "app_version": "2.0.9-beta.7",
+      "translated": 11352,
       "outdated": 663,
       "total": 13767,
       "path": "languages/ru/ru.json",
-      "commit": "2e92f514d85ec3238196f948c656e526467c9fab",
+      "commit": "26466ec70b57240c8f0a73c8be051a523e28236b",
       "updated": "2026-12-29",
-      "size": 2339264,
-      "sha256": "4a26738e116047f4cee2f010d6955443b0017864fff3a7a22a1c682a69872092"
+      "size": 1948719,
+      "sha256": "5845a3c02773bf7266096e3ea86afb06a1953c675ceae67889f35f2145ef0652"
     },
     {
       "id": "es",
@@ -453,6 +453,30 @@
       "updated": "2026-12-28",
       "size": 1581708,
       "sha256": "448b2786c02092a2fad51ef40b8897f8c88454f9f735051312da25627482553a"
+    },
+    {
+      "id": "uk",
+      "code": "uk",
+      "name": "Ukrainian",
+      "native_name": "Українська",
+      "variant": "",
+      "rtl": false,
+      "description": "Ukrainian translation of Antitox Code, made with AI assistance and verified by a human",
+      "authors": [
+        {
+          "name": "Alter0Code"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 11339,
+      "outdated": 664,
+      "total": 13767,
+      "path": "languages/uk/uk.json",
+      "commit": "26466ec70b57240c8f0a73c8be051a523e28236b",
+      "updated": "2026-12-29",
+      "size": 1975012,
+      "sha256": "7abd1c44838c6fb5baacab161cbf7f29f58e87679782e5310f0952c923347802"
     },
     {
       "id": "vi",
