@@ -22,20 +22,20 @@ tap the language to show the app in it.
 | Language | | Translated | By | File |
 |---|---|---|---|---|
 | Arabic | العربية | 97% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
-| Azerbaijani | Azərbaycan | 82% | [fn](https://github.com/ferhadnecef) | [az](languages/az/az.json) |
+| Azerbaijani | Azərbaycan | 81% | [fn](https://github.com/ferhadnecef) | [az](languages/az/az.json) |
 | Bengali | বাংলা | 82% | [MD Tamim Hasan Akando](https://github.com/mthtamim) | [bn](languages/bn/bn.json) |
-| Chinese (Simplified) | 简体中文 | 98% | [Zmin](https://github.com/Zmin2003), [yuxi](https://github.com/rdxyyds-lgtm) | [zh-hans](languages/zh-Hans/zh-hans.json) |
+| Chinese (Simplified) | 简体中文 | 97% | [Zmin](https://github.com/Zmin2003), [yuxi](https://github.com/rdxyyds-lgtm) | [zh-hans](languages/zh-Hans/zh-hans.json) |
 | German | Deutsch | 82% | [Viktor Olenberg](https://github.com/Vitjao777), [GitHub Copilot](https://github.com/copilot) | [de](languages/de/de.json) |
-| Hindi | हिन्दी | 67% | Antitox Code | [hi](languages/hi/hi.json) |
+| Hindi | हिन्दी | 66% | Antitox Code | [hi](languages/hi/hi.json) |
 | Indonesian | Bahasa Indonesia | 97% | [Neryou](https://github.com/Noirero) | [id](languages/id/id.json) |
-| Italian | Italiano | 79% | suka, Traduzione lingua italiana, [mirkoprx](https://github.com/mirkoprx) | [it](languages/it/it.json) |
-| Nepali | नेपाली | 67% | Antitox Code | [ne](languages/ne/ne.json) |
-| Persian | فارسی | 82% | [Mehrshad0101](https://github.com/Mehrshad0101) | [fa](languages/fa/fa.json) |
+| Italian | Italiano | 78% | suka, Traduzione lingua italiana, [mirkoprx](https://github.com/mirkoprx) | [it](languages/it/it.json) |
+| Nepali | नेपाली | 66% | Antitox Code | [ne](languages/ne/ne.json) |
+| Persian | فارسی | 81% | [Mehrshad0101](https://github.com/Mehrshad0101) | [fa](languages/fa/fa.json) |
 | Polish | Polski | 79% | Antitox Code, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |
-| Portuguese (Brazil) | Português (Brasil) | 82% | OPUS-MT / University of Helsinki, [Coding-BR](https://github.com/Coding-BR) | [pt-br](languages/pt-BR/pt-br.json) |
+| Portuguese (Brazil) | Português (Brasil) | 81% | OPUS-MT / University of Helsinki, [Coding-BR](https://github.com/Coding-BR) | [pt-br](languages/pt-BR/pt-br.json) |
 | Russian | Русский | 82% | [kuprizzz](https://github.com/Selyrith), [fn](https://github.com/ferhadnecef), fn ferhadnecef translate | [ru](languages/ru/ru.json) |
-| Spanish | Español | 97% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
-| Thai | ไทย | 82% | [pigotja](https://github.com/pigotja) | [th](languages/th/th.json) |
+| Spanish | Español | 96% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
+| Thai | ไทย | 81% | [pigotja](https://github.com/pigotja) | [th](languages/th/th.json) |
 | Turkish | Türkçe | 79% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
 | Ukrainian | Українська | 82% | Alter0Code | [uk](languages/uk/uk.json) |
 | Vietnamese | Tiếng Việt | 95% | Antitox Code, [anhthao121](https://github.com/anhthao121), [huyzxr](https://github.com/huyzxr), [thtuan612](https://github.com/thtuan612) +1 | [vi](languages/vi/vi.json) |
