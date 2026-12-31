@@ -54,7 +54,7 @@ tap the language to show the app in it.
 | Persian | فارسی | 80% | [Mehrshad0101](https://github.com/Mehrshad0101) | [fa](languages/fa/fa.json) |
 | Polish | Polski | 78% | Antitox Code, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |
 | Portuguese (Brazil) | Português (Brasil) | 80% | OPUS-MT / University of Helsinki, [Coding-BR](https://github.com/Coding-BR) | [pt-br](languages/pt-BR/pt-br.json) |
-| Russian | Русский | 80% | [kuprizzz](https://github.com/Selyrith), [fn](https://github.com/ferhadnecef), fn ferhadnecef translate | [ru](languages/ru/ru.json) |
+| Russian | Русский | 97% | [kuprizzz](https://github.com/Selyrith), [fn](https://github.com/ferhadnecef), fn ferhadnecef translate | [ru](languages/ru/ru.json) |
 | Spanish | Español | 95% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
 | Tamil | தமிழ் | 97% | Antitox Code | [ta](languages/ta/ta.json) |
 | Telugu | తెలుగు | 97% | Antitox Code | [te](languages/te/te.json) |
