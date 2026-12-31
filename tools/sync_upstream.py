@@ -119,9 +119,38 @@ def clean_authors(raw_authors, rules: dict):
     return out
 
 
+def merge_authors(up_authors, existing_authors):
+    """Keep upstream authors and append any existing local authors not already listed."""
+    out = list(up_authors)
+    seen = set()
+    for a in out:
+        key = str(a.get("github", "")).strip().lower() or str(a.get("name", "")).strip().lower()
+        if key:
+            seen.add(key)
+    for a in existing_authors or []:
+        if not isinstance(a, dict):
+            continue
+        name = str(a.get("name", "")).strip()
+        if not name:
+            continue
+        key = str(a.get("github", "")).strip().lower() or name.lower()
+        if key not in seen:
+            seen.add(key)
+            out.append(a)
+    return out
+
+
 def sync_pack(src_path: str, rel: str, english: dict, cleaner, map_key, rules: dict):
     with open(src_path, encoding="utf-8-sig") as f:
         src = json.load(f, object_pairs_hook=OrderedDict)
+
+    dst = os.path.join(LANGUAGES, rel)
+    existing = None
+    if os.path.exists(dst):
+        with open(dst, encoding="utf-8-sig") as f:
+            existing = json.load(f, object_pairs_hook=OrderedDict)
+    existing_strings = (existing or {}).get("strings") or {}
+    existing_sources = (existing or {}).get("sources") or {}
 
     our_keys = set(english.keys())
     drop_keys = set(rules.get("drop_keys", []))
@@ -130,6 +159,7 @@ def sync_pack(src_path: str, rel: str, english: dict, cleaner, map_key, rules: d
     out_sources = OrderedDict()
     skipped_ph = 0
     dropped = 0
+    preserved = 0
     src_sources = src.get("sources") or {}
 
     for k, v in (src.get("strings") or {}).items():
@@ -161,31 +191,63 @@ def sync_pack(src_path: str, rel: str, english: dict, cleaner, map_key, rules: d
         if any(re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", t) for t in texts):
             skipped_ph += 1
             continue
+        # Never regress a local translation that matches current en.json when upstream is stale/unhashed
+        en_hash = text_hash(en_val)
+        up_hash = str(src_sources[k]) if k in src_sources else None
+        ex_hash = str(existing_sources[mk]) if mk in existing_sources else None
+        if mk in existing_strings and ex_hash == en_hash and up_hash != en_hash:
+            out_strings[mk] = existing_strings[mk]
+            out_sources[mk] = ex_hash
+            preserved += 1
+            continue
         out_strings[mk] = cv
-        # Preserve hash if upstream tracked one; otherwise leave unset (treated as translated)
-        if k in src_sources:
-            out_sources[mk] = str(src_sources[k])
+        if up_hash is not None:
+            out_sources[mk] = up_hash
+
+    # Preserve existing local translations that upstream does not have (never wipe local work)
+    for mk, ex_val in existing_strings.items():
+        if mk in out_strings or mk not in our_keys or mk in drop_keys:
+            continue
+        en_val = english[mk]
+        if isinstance(en_val, dict):
+            if not isinstance(ex_val, dict) or not ex_val.get("other"):
+                continue
+        else:
+            if not isinstance(ex_val, str) or not ex_val:
+                continue
+        if placeholders(ex_val) - placeholders(en_val):
+            continue
+        out_strings[mk] = ex_val
+        if mk in existing_sources:
+            out_sources[mk] = str(existing_sources[mk])
+        preserved += 1
 
     if not out_strings:
         print(f"SKIP {rel}: 0 usable strings")
         return False
 
     desc = cleaner(str(src.get("description", "") or "")).strip()[:600]
+    if not desc and existing and existing.get("description"):
+        desc = str(existing["description"]).strip()[:600]
     out = OrderedDict()
     out["$schema"] = SCHEMA_URL
     out["format"] = FORMAT
     out["format_version"] = 2
     if src.get("id"):
         out["id"] = src["id"]
+    elif existing and existing.get("id"):
+        out["id"] = existing["id"]
     out["code"] = src["code"]
     out["name"] = str(src["name"]).strip()
     out["native_name"] = str(src.get("native_name", "") or "").strip()
     if src.get("variant"):
         out["variant"] = str(src["variant"]).strip()[:40]
+    elif existing and existing.get("variant"):
+        out["variant"] = str(existing["variant"]).strip()[:40]
     out["rtl"] = bool(src.get("rtl", False))
     if desc:
         out["description"] = desc
-    out["authors"] = clean_authors(src.get("authors"), rules)
+    out["authors"] = merge_authors(clean_authors(src.get("authors"), rules), (existing or {}).get("authors"))
     if src.get("based_on"):
         out["based_on"] = str(src["based_on"]).strip()
     if src.get("app_version"):
@@ -194,16 +256,15 @@ def sync_pack(src_path: str, rel: str, english: dict, cleaner, map_key, rules: d
     if out_sources:
         out["sources"] = out_sources
 
-    dst = os.path.join(LANGUAGES, rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     rendered = json.dumps(out, ensure_ascii=False, indent=2) + "\n"
     old = open(dst, encoding="utf-8").read() if os.path.exists(dst) else None
     if old != rendered:
         with open(dst, "w", encoding="utf-8", newline="\n") as f:
             f.write(rendered)
-        print(f"UPDATED {rel}: {len(out_strings)} strings (dropped={dropped}, skipped_invalid={skipped_ph})")
+        print(f"UPDATED {rel}: {len(out_strings)} strings (preserved={preserved}, dropped={dropped}, skipped_invalid={skipped_ph})")
         return True
-    print(f"UNCHANGED {rel}: {len(out_strings)} strings")
+    print(f"UNCHANGED {rel}: {len(out_strings)} strings (preserved={preserved})")
     return False
 
 

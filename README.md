@@ -67,7 +67,7 @@ tap the language to show the app in it.
 The table and [`index.json`](index.json) are rebuilt automatically after every change.
 
 > [!TIP]
-> **Latest additions:** **Tamil (`ta`, தமிழ்)** and **Telugu (`te`, తెలుగు)** are now live at **97%** (`13,759 / 14,060` strings), alongside **Ukrainian (`uk`)**, **Hindi (`hi`)**, **Bengali (`bn`)**, **Nepali (`ne`)**, and 14 more packs. Packs marked `"AI translation, not reviewed"` welcome pull requests from native speakers to polish phrasing.
+> **Latest additions:** **Tamil (`ta`, தமிழ்)**, **Telugu (`te`, తెలుగు)**, and restored **Russian (`ru`, Русский)** are live at **97%** (`13,759 / 14,060` strings), alongside **Ukrainian (`uk`)**, **Hindi (`hi`)**, **Bengali (`bn`)**, **Nepali (`ne`)**, and 13 more packs. Packs marked `"AI translation, not reviewed"` welcome pull requests from native speakers to polish phrasing.
 
 ## Add a new language: step by step
 
