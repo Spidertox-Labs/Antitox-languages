@@ -368,14 +368,14 @@
       ],
       "based_on": "",
       "app_version": "2.0.9-beta.7",
-      "translated": 13759,
+      "translated": 13758,
       "outdated": 670,
       "total": 14060,
       "path": "languages/ru/ru.json",
-      "commit": "30978a435a75078c246eca443cac18477e829e4a",
+      "commit": "a0cf819b81ccebcc0a1e89850ccfd4675a3333e0",
       "updated": "2026-12-31",
-      "size": 2338251,
-      "sha256": "43858bc60857f43d71f89ac9523f16a5c7ea854e7fa1ba581858181d137e7f59"
+      "size": 2337901,
+      "sha256": "2fed7be70fe3588cfde17f55226c16e58641e6e71ed6a0454328da748550a692"
     },
     {
       "id": "es",
