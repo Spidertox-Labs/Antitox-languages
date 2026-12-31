@@ -1,6 +1,27 @@
+<div align="center">
+
 # Antitox Code Languages
 
-Translations of the [Antitox Code](https://github.com/Spidertox-Labs/Antitox-Code) Android app, made by the people who use it.
+**Community translations for the [Antitox Code](https://github.com/Spidertox-Labs/Antitox-Code) Android app** *(formerly Intelli AI)*
+
+[![Languages](https://img.shields.io/badge/Languages-20%20Packs-B6FF3B?style=flat-square&logo=googletranslate&logoColor=black)](#languages)
+[![Base Strings](https://img.shields.io/badge/Base%20Strings-14%2C060-7C3AED?style=flat-square)](#languages)
+[![Check Packs](https://img.shields.io/github/actions/workflow/status/Spidertox-Labs/Antitox-languages/check.yml?branch=main&style=flat-square&label=Checks)](https://github.com/Spidertox-Labs/Antitox-languages/actions/workflows/check.yml)
+[![Publish List](https://img.shields.io/github/actions/workflow/status/Spidertox-Labs/Antitox-languages/publish.yml?branch=main&style=flat-square&label=Index%20Build)](https://github.com/Spidertox-Labs/Antitox-languages/actions/workflows/publish.yml)
+[![License](https://img.shields.io/badge/License-GPLv3-5B21B6?style=flat-square)](LICENSE)
+
+[**Antitox Code**](https://github.com/Spidertox-Labs/Antitox-Code) &nbsp;•&nbsp;
+[**Website**](https://antitox-code.pages.dev/) &nbsp;•&nbsp;
+[**Languages**](#languages) &nbsp;•&nbsp;
+[**Add a Language**](#add-a-new-language-step-by-step) &nbsp;•&nbsp;
+[**SpiderTox Labs**](https://spidertox-labs.pages.dev/) &nbsp;•&nbsp;
+[**Wiki**](https://spidertox-labs.pages.dev/wiki) &nbsp;•&nbsp;
+[**Discord**](https://discord.gg/TvtxRqtPv) &nbsp;•&nbsp;
+[**Telegram**](https://t.me/spidertoxlabs)
+
+</div>
+
+<br>
 
 The app itself ships only English. Every other language lives here, so the app stays small, any language can be
 added or fixed at any time without a new app release, and no language gets a special place.
@@ -45,8 +66,8 @@ tap the language to show the app in it.
 
 The table and [`index.json`](index.json) are rebuilt automatically after every change.
 
-> **Pirate English (TEST)** is a test pack, not a real translation. It's here to try downloading, updating and
-> removing a language, and its texts are silly pirate speak made by swapping words. Please don't use it for real.
+> [!TIP]
+> **Latest additions:** **Tamil (`ta`, தமிழ்)** and **Telugu (`te`, తెలుగు)** are now live at **97%** (`13,759 / 14,060` strings), alongside **Ukrainian (`uk`)**, **Hindi (`hi`)**, **Bengali (`bn`)**, **Nepali (`ne`)**, and 14 more packs. Packs marked `"AI translation, not reviewed"` welcome pull requests from native speakers to polish phrasing.
 
 ## Add a new language: step by step
 
@@ -278,3 +299,19 @@ The translations are © their authors (listed in each pack's `authors`) and are 
 [GNU General Public License v3.0](LICENSE) or any later version, the same license as the Antitox Code app.
 They translate the app's own texts, so they share its license. By sending a translation (a pull request or the
 "Share a translation" form), you agree to share it under this license.
+
+---
+
+<div align="center">
+
+**[SpiderTox Labs](https://spidertox-labs.pages.dev/)** &nbsp;•&nbsp;
+[Antitox Code](https://github.com/Spidertox-Labs/Antitox-Code) &nbsp;•&nbsp;
+[Website](https://antitox-code.pages.dev/) &nbsp;•&nbsp;
+[Wiki](https://spidertox-labs.pages.dev/wiki) &nbsp;•&nbsp;
+[VS Code Extension](https://github.com/Spidertox-Labs/Antitox-vscode-extension) &nbsp;•&nbsp;
+[SOCA](https://github.com/spidertox/SOCA) &nbsp;•&nbsp;
+[Linktree](https://linktr.ee/spidertox) &nbsp;•&nbsp;
+[Discord](https://discord.gg/TvtxRqtPv) &nbsp;•&nbsp;
+[Telegram](https://t.me/spidertoxlabs)
+
+</div>
